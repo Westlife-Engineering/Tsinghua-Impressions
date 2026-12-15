@@ -52,3 +52,5 @@ OUT="$PWD/work/frames" "$BLENDER" -b --factory-startup -t 4 --python-exit-code 5
 作业被中断时，先确认相关进程均已退出。检查不完整的 PNG，移出损坏帧及同名残留 .lock，再运行相同命令补帧。重做某一镜时记得同步移出 work/print 中对应的调色帧。若要在 Blender 中查看连续动画，打开 scenes 步骤生成的布景，在相机视图中播放本地时间轴。工程采用确定性建模种子，光追和编码结果会随驱动、处理器、降噪器和 FFmpeg 构建版本产生小幅差异。
 
 下载后在仓库根目录执行 `sha256sum -c SHA256SUMS` 可核对发布文件。需要检查影片时使用 `python3 check.py Tsinghua-Impressions.mp4`，该检查会全片解码并核对画幅、帧数、时间、音轨和片尾。
+
+用 `python3 stills.py work/print work/stills` 可按发布版帧号导出十张 JPEG 静帧。片名时序与调色以 [finish.py](finish.py) 为准，帧号从零开始。
