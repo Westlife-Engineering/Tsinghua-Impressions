@@ -1,0 +1,80 @@
+path	source_asset	credit	source_license	source_url	file_changes	sha256
+fonts/CG.ttf	Cormorant Garamond 4.001	The Cormorant Project Authors	OFL-1.1	https://github.com/google/fonts/tree/main/ofl/cormorantgaramond	仅改文件名	b20b7d9626dd956b2c5e558692ad328b1f19e3275e2782db4fa07670d83f35e0
+fonts/Ma.ttf	Ma Shan Zheng 2.003	The Ma Shan Zheng Project Authors	OFL-1.1	https://github.com/google/fonts/tree/main/ofl/mashanzheng	仅改文件名	6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb
+v2/art/Hei.otf	Source Han Sans CN Medium 2.005	Adobe	OFL-1.1	https://github.com/adobe-fonts/source-han-sans/blob/2.005R/SubsetOTF/CN/SourceHanSansCN-Medium.otf	仅改文件名	a94e558a2fe972bee4f46bce0843abff37063fd68c33f1e7d9058f6f09432b01
+v2/art/asphalt_02_diff_2k.jpg	Asphalt 02	Rob Tuytel	CC0-1.0	https://polyhaven.com/a/asphalt_02	原尺寸 JPEG 重编码	29a98f6d6f6eb8d7f594de52b1c800ba1e6c2a3eac51f2a9bd363dfc1390856f
+v2/art/asphalt_02_nor_gl_2k.jpg	Asphalt 02	Rob Tuytel	CC0-1.0	https://polyhaven.com/a/asphalt_02	原尺寸 JPEG 重编码	efcdb79060e7eb0ca9a8bd9d404ae3c22c26367f6982c7547fbf9e064e441fdb
+v2/art/autumn_field_puresky_2k.hdr	Autumn Field (Pure Sky)	Jarod Guest（天空修整）、Sergej Majboroda（原作）	CC0-1.0	https://polyhaven.com/a/autumn_field_puresky	原图	c54d0b38c90417419f83ed695c56f47675565536b0d3aa9a023a7472a70ed844
+v2/art/bark_willow_02_diff_2k.jpg	Bark Willow 02	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/bark_willow_02	原尺寸 JPEG 重编码	586addeb1cd88e400897516284ae16afd7ce57392559fc72874e79b6f2453cde
+v2/art/bark_willow_02_nor_gl_2k.jpg	Bark Willow 02	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/bark_willow_02	原尺寸 JPEG 重编码	dacbe5270316c302d0dc30d1839bab61ffb79b12dd105addcaae64ff2d3d29da
+v2/art/brushed_concrete_diff_2k.jpg	Brushed Concrete	Dario Barresi（处理）、Dimitrios Savva（摄影）	CC0-1.0	https://polyhaven.com/a/brushed_concrete	原尺寸 JPEG 重编码	73dd3fc88441116825c891c0b6970c1329e290596fa16ac1ab1248bcdc1bd822
+v2/art/brushed_concrete_nor_gl_2k.jpg	Brushed Concrete	Dario Barresi（处理）、Dimitrios Savva（摄影）	CC0-1.0	https://polyhaven.com/a/brushed_concrete	原尺寸 JPEG 重编码	4595b3ec021d4d8c64e7fa49519fd1a37039dc41429e2c0daddf0556ea557680
+v2/art/chinese_hackberry_bark_diff_2k.jpg	Chinese Hackberry Bark	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/chinese_hackberry_bark	原尺寸 JPEG 重编码	36d6de8a30d225879b7388f503a65c332862d4fcf340c371dfcbf68f44435553
+v2/art/chinese_hackberry_bark_nor_gl_2k.jpg	Chinese Hackberry Bark	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/chinese_hackberry_bark	原尺寸 JPEG 重编码	704561f7d30bb3f34788640c6e4e61d171bd6556290454a826a955df764222c9
+v2/art/concrete_floor_02_diff_2k.jpg	Concrete Floor 02	Rob Tuytel	CC0-1.0	https://polyhaven.com/a/concrete_floor_02	原尺寸 JPEG 重编码	d47ed25c7608080ff3939bff218ef819e1d7f1ac6b3f3b6b65fbddbee9103f19
+v2/art/concrete_floor_02_nor_gl_2k.jpg	Concrete Floor 02	Rob Tuytel	CC0-1.0	https://polyhaven.com/a/concrete_floor_02	原尺寸 JPEG 重编码	06d25cd78ffd8ed98b343bef51e34335f4b9f1464eb68b1c9911d3b2d52de00a
+v2/art/cracked_concrete_02_diff_2k.jpg	Cracked Concrete 02	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/cracked_concrete_02	原尺寸 JPEG 重编码	3f781f440ed7138eea7c8b1f7894de815d8155714412838e99adb4769895de4c
+v2/art/cracked_concrete_02_nor_gl_2k.jpg	Cracked Concrete 02	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/cracked_concrete_02	原尺寸 JPEG 重编码	924445c3c58456774c8610a751b4b32c1dc19e7415806c0b8f17cdd538fb28de
+v2/art/grass_ground_diff_2k.jpg	Grass Ground	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/grass_ground	原尺寸 JPEG 重编码	2cfbd19cdee76d0469298431aeca21948adc76bc819e8abe8e192ff3c5989a26
+v2/art/grass_ground_nor_gl_2k.jpg	Grass Ground	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/grass_ground	原尺寸 JPEG 重编码	6f8213e2d1b69b0e4d86e59dbca710561545e8e909fcf932bf237331fb978d33
+v2/art/gravel_concrete_02_diff_1k.jpg	Gravel Concrete 02	Dario Barresi（处理）、Charlotte Baglioni（摄影）	CC0-1.0	https://polyhaven.com/a/gravel_concrete_02	原尺寸 JPEG 重编码	ee89af561ff04161ec978cb494692fdca7646dde21119e4c4ce38a402b1dbe2a
+v2/art/gravel_concrete_02_nor_gl_1k.jpg	Gravel Concrete 02	Dario Barresi（处理）、Charlotte Baglioni（摄影）	CC0-1.0	https://polyhaven.com/a/gravel_concrete_02	原尺寸 JPEG 重编码	4c25f2fb7e1df66c3c786c7b5672b5c473ab1cead2002f74bed0db231374e5f3
+v2/art/jolcham_oak_bark_01_diff_2k.jpg	Jolcham Oak Bark 01	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/jolcham_oak_bark_01	原尺寸 JPEG 重编码	051bb78829aea9be616d05b5d11aacef9291a56c1247b62fac35bbaf2b8089d9
+v2/art/jolcham_oak_bark_01_nor_gl_2k.jpg	Jolcham Oak Bark 01	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/jolcham_oak_bark_01	原尺寸 JPEG 重编码	7321464f9f681b0cc64f6e549d2c4d01b490970fd375a915c2aee519152473a6
+v2/art/kloofendal_38d_partly_cloudy_puresky_2k.hdr	Kloofendal 38d Partly Cloudy (Pure Sky)	Greg Zaal（原作）、Jarod Guest（天空修整）	CC0-1.0	https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky	原图	a24bde75b46707fb51770626fad7dbd6986eb80754e4b05bc76739d4f3122cd7
+v2/art/patina/feldspar.png	Granite Tile 04	Amal Kumar	CC0-1.0	https://polyhaven.com/a/granite_tile_04	4K 取样拼接，重排通道	68fef3112688ee94954006b162918b1241b713cd17c0ee515f045b235a3f11bf
+v2/art/patina/render.png	Red Plaster Weathered	Amal Kumar	CC0-1.0	https://polyhaven.com/a/red_plaster_weathered	2K 缩放，重排通道	bee99e830863bcdbb387ff471d83c4615904b000cc02109e335301163371176b
+v2/art/pine_bark_diff_1k.jpg	Pine Bark	Dimitrios Savva	CC0-1.0	https://polyhaven.com/a/pine_bark	原尺寸 JPEG 重编码	6a58e8c22c2b1d1a962fa5deb107ac9bd27739ee27b86e4bd63abb1b8cf3bfd4
+v2/art/pine_bark_nor_gl_1k.jpg	Pine Bark	Dimitrios Savva	CC0-1.0	https://polyhaven.com/a/pine_bark	原尺寸 JPEG 重编码	563d690450e58998bd197ef97954bf5b140f67b6bdd8fa8afe15e3b743a57641
+v2/art/twigs/LeafSet009_Color.jpg	Leaf Set 009	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet009	1K-JPG 原图，仅改文件名	864b0e5cbd8e238b8f707138da1b4c05a4ca82b43c8cd637996d9f7538eba136
+v2/art/twigs/LeafSet013_Color.jpg	Leaf Set 013	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet013	1K-JPG 原图，仅改文件名	de092054ca1788e045f924da9cf79b111aa8878476751893107977a0357d41c9
+v2/art/twigs/LeafSet014_Color.jpg	Leaf Set 014	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet014	1K-JPG 原图，仅改文件名	3f7b799e43ea2cca95ebdaa0414a85ea9c8a9149a055f2792166c417431750b4
+v2/art/twigs/LeafSet024_Color.jpg	Leaf Set 024	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet024	1K-JPG 原图，仅改文件名	f5c6cbf36de217af8ae06cf5d7badd035e04c341594aa618abacc2a9d8dbb8c8
+v2/art/twigs/LeafSet027_Color.jpg	Leaf Set 027	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet027	1K-JPG 原图，仅改文件名	d5295fb5e1cba26def692fe65a1e130a6115ce15a3bceb3e2e691575811eccf6
+v2/art/twigs/pine_sapling_medium.blend	Pine Sapling Medium	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/pine_sapling_medium	选用 B 株 LOD1，内嵌 9 张贴图	c5f02d3e1655bd2793886b62988f847c79b856de0baff802e1fa9765e3a07102
+v2/art/twigs/pine_tree_01_twig_alpha_1k.png	Pine Tree 01	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/pine_tree_01	原图	6f91aa99f2c27108d6f817f874954aa7df8bfbb4dea2673e9322555a6ae79d99
+v2/art/twigs/pine_tree_01_twig_diff_1k.png	Pine Tree 01	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/pine_tree_01	原图	d02c031de64b8ad671f3dd0da19870fa4783d912ae6674aeab0702871deeaeaa
+v2/art/twigs/tree_small_02.blend	Tree Small 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/tree_small_02	选用 LOD1，内嵌 10 张贴图	e4f911c37a9cbe5b79c5b55e69e4f225d8c09d2832abaec8f02fe0b1f1a937b5
+v2/art/withered_grass_diff_1k.jpg	Withered Grass	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/withered_grass	原尺寸 JPEG 重编码	bd1775c9869329e187f2838d262d43899a1b3383ac2964888f6a7d58c9b9ef48
+v2/art/withered_grass_nor_gl_1k.jpg	Withered Grass	Charlotte Baglioni	CC0-1.0	https://polyhaven.com/a/withered_grass	原尺寸 JPEG 重编码	0e71b649a1e0e8c0ff8191f7891cbf92acc98610cbaf805c8b3df237a42c28fe
+v2/assets/understory/LeafSet006_Color.jpg	Leaf Set 006	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet006	1K-JPG 原图，仅改文件名	cf86a437bc1882d448435d7b61826c1919d667548e217889bdf0b3d70fc625d6
+v2/assets/understory/LeafSet006_NormalGL.jpg	Leaf Set 006	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet006	1K-JPG 原图，仅改文件名	dfd73c4b555e920eb8e2e61fc1d6fee8662bdc780c6840f46bc74a251880ecb2
+v2/assets/understory/LeafSet006_Opacity.jpg	Leaf Set 006	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet006	1K-JPG 原图，仅改文件名	1149441352895fee9ba55b8187167f82fab328ae2798c5d89dd49e2141b17d42
+v2/assets/understory/LeafSet009_NormalGL.jpg	Leaf Set 009	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet009	1K-JPG 原图，仅改文件名	74f56ee5713c3a9bffb35566db79ee7ee2eedc814527770708d44a7b3a78289a
+v2/assets/understory/LeafSet009_Opacity.jpg	Leaf Set 009	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet009	1K-JPG 原图，仅改文件名	4455b65952a8e1547bb2fe0b3be995c3b1182f65771d29c52604fbdf0afd242c
+v2/assets/understory/LeafSet027_NormalGL.jpg	Leaf Set 027	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet027	1K-JPG 原图，仅改文件名	c3ed53412540baa0761b9257e54505706b1689b2579049da965665aa5e71fff5
+v2/assets/understory/LeafSet027_Opacity.jpg	Leaf Set 027	ambientCG (Lennart Demes)	CC0-1.0	https://ambientcg.com/a/LeafSet027	1K-JPG 原图，仅改文件名	d44071d39929107fafa38bbdb6fa962773105dc88086cc1c79d70d2e6f128126
+v2/assets/understory/dry_branches_medium_01.npz	Dry Branches Medium 01	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/dry_branches_medium_01	提取网格与 UV	887e7ad10f765b1c538e27acc2ae3d697672f770c83e92856592fab35ef8ce14
+v2/assets/understory/dry_branches_medium_01_diff_1k.jpg	Dry Branches Medium 01	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/dry_branches_medium_01	原图	1fbaf810a9ca29d2faf0a179834e8dce10cf4854bafe13f63af111030b3ec660
+v2/assets/understory/dry_branches_medium_01_nor_gl_1k.jpg	Dry Branches Medium 01	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/dry_branches_medium_01	原图	62f5205bfec599000bb7a430e003bbada939bc8d7976a7d3ab7709fd5893413c
+v2/assets/understory/grass_bermuda_01.npz	Grass Bermuda 01	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/grass_bermuda_01	提取网格与 UV	bd671cb6f2729db7135a638ec0c47723dadf429b91882844ed59bbefc4b2bb23
+v2/assets/understory/grass_bermuda_01_alpha_1k.png	Grass Bermuda 01	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/grass_bermuda_01	原图	e58b3052aad2f107cdd763e437f80ed8fb5a31bcc43b44023f7f767cb3d9888e
+v2/assets/understory/grass_bermuda_01_diff_1k.jpg	Grass Bermuda 01	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/grass_bermuda_01	原图	ef202eeb8f8fb3312446009acecc87e5679a7d612e4dee859d8a849e00af5fcb
+v2/assets/understory/grass_medium_01.npz	Grass Medium 01	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/grass_medium_01	提取网格与 UV	aca91ed81037a4ecb36115d3a10d2b13cd7ae29117f3b539e8c4748079aa416d
+v2/assets/understory/grass_medium_01_alpha_1k.png	Grass Medium 01	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/grass_medium_01	原图	711a8e49af758d6a6ce1f610db858899a27be19da6d1866bd35c13bc7b8ffeff
+v2/assets/understory/grass_medium_01_diff_1k.jpg	Grass Medium 01	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/grass_medium_01	原图	71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050
+v2/assets/understory/grass_medium_01_dry_diff_1k.jpg	Grass Medium 01	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/grass_medium_01	原图	41886a87024ad554987b6fc5b9ae633d90b9c649998ccbf1b4b551f41d04bc76
+v2/assets/understory/grass_medium_02.npz	Grass Medium 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/grass_medium_02	提取网格与 UV	b6229178f409c122d88bcefc5b3a7dde66d4ecde98303c46f2a554a99e7233ff
+v2/assets/understory/grass_medium_02_alpha_1k.png	Grass Medium 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/grass_medium_02	原图	15976877b3dbd22cd496a9549f1eb7d86710846a3631fb87eedbf046519e339f
+v2/assets/understory/grass_medium_02_diff_1k.jpg	Grass Medium 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/grass_medium_02	原图	91ae99005b449011aceb207a68a937258fd9bfd66ff367d344c50398b1df389c
+v2/assets/understory/grass_medium_02_dry_diff_1k.jpg	Grass Medium 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/grass_medium_02	原图	87cbc98dc75d06d11de1eb169e24c98b5ab63b2a6eba94f22e017bf7a0480b62
+v2/assets/understory/root_cluster_01.npz	Root Cluster 01	Jenelle van Heerden（摄影）、Rico Cilliers（摄影与处理）	CC0-1.0	https://polyhaven.com/a/root_cluster_01	减面，提取网格与 UV	056a0f79590f3403777d860f408ba30b2dc09fc7486521ab303f060682e4a41f
+v2/assets/understory/root_cluster_01_diff_1k.jpg	Root Cluster 01	Jenelle van Heerden（摄影）、Rico Cilliers（摄影与处理）	CC0-1.0	https://polyhaven.com/a/root_cluster_01	原图	3f4dbb0864982d228d37ee283125b8f8eb442b019fa5469249b332cb7b9d6d62
+v2/assets/understory/root_cluster_01_nor_gl_1k.jpg	Root Cluster 01	Jenelle van Heerden（摄影）、Rico Cilliers（摄影与处理）	CC0-1.0	https://polyhaven.com/a/root_cluster_01	原图	4e16ca657a47112137cfbb2985e4473c1f2554631739826985fd61fc49c25e5b
+v2/assets/understory/searsia_lucida.npz	Searsia Lucida	James Ray Cock（建模）、Jenelle van Heerden（摄影）	CC0-1.0	https://polyhaven.com/a/searsia_lucida	提取网格与 UV	bdc8671609d4af39050930921028f1a11008669a4100abe1caadebd173339023
+v2/assets/understory/searsia_lucida_alpha_1k.png	Searsia Lucida	James Ray Cock（建模）、Jenelle van Heerden（摄影）	CC0-1.0	https://polyhaven.com/a/searsia_lucida	原图	2306c054f7188aa34fdbfd1be725899159c82730c1a5c14fcc56ef7353107006
+v2/assets/understory/searsia_lucida_diff_1k.jpg	Searsia Lucida	James Ray Cock（建模）、Jenelle van Heerden（摄影）	CC0-1.0	https://polyhaven.com/a/searsia_lucida	原图	5d99ed106c6629d91cf5d29f067c1fd10ff4894df40634abb6c4694c59d3c764
+v2/assets/understory/searsia_lucida_nor_gl_1k.jpg	Searsia Lucida	James Ray Cock（建模）、Jenelle van Heerden（摄影）	CC0-1.0	https://polyhaven.com/a/searsia_lucida	原图	d28556973d1cbf96c5327341be7a71da66ac63ed97b31f22162376a9f95b0041
+v2/assets/understory/shrub_02.npz	Shrub 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_02	提取网格与 UV	d081036590f7e4a783807379b17ee10cb50bc05a4825ef7a6bb53df2238f8796
+v2/assets/understory/shrub_02_alpha_1k.png	Shrub 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_02	原图	5c2c31bac311051db77443e1780078403c2df0a832c40fe6ed7bcd982695cdf0
+v2/assets/understory/shrub_02_diff_1k.jpg	Shrub 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_02	原图	9956eff294034d70516d867e9668428a23d782feb3d4c34061dce5e44bacd5a8
+v2/assets/understory/shrub_02_nor_gl_1k.jpg	Shrub 02	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_02	原图	54c24e433365d5410223b7ebd2b33042b80831f80976e10768114db5ef6911d7
+v2/assets/understory/shrub_04.npz	Shrub 04	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_04	提取网格与 UV	842b031542b6ee8ea4397493e1bcfa6aeb6a5caf2eb660d46a0ad68fe1631eab
+v2/assets/understory/shrub_04_alpha_1k.png	Shrub 04	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_04	原图	6ddd60dcdbdcf55d7258ae747866f68f5acc9d88a7735c9eb05b02d6dec527e3
+v2/assets/understory/shrub_04_diff_1k.jpg	Shrub 04	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_04	原图	0b0fa0a474753d13f3093858cea79d0de05da1e6a0c5d6e181cd351080980b6c
+v2/assets/understory/shrub_04_nor_gl_1k.jpg	Shrub 04	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_04	原图	200d791e0474495bfc876ba1c289dade669c6a5b124647c55bc840a875f6b51c
+v2/assets/understory/shrub_04_veins.npy	Shrub 04	Rico Cilliers	CC0-1.0	https://polyhaven.com/a/shrub_04	从透明度图提取叶片轮廓	1ab73fcb8bdfb016ddd679742f7672eb5c128e58fda1ab024c8a0874f0327e4f
+v2/assets/understory/weed_plant_02.npz	Weed Plant 02	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/weed_plant_02	提取网格与 UV	8f86cdcb006a1badf43cdbdef335f1104456bed2e289a8e1d09e223a922459e9
+v2/assets/understory/weed_plant_02_alpha_1k.png	Weed Plant 02	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/weed_plant_02	原图	ceb47162756cba3d8306ce8aa7097f81786c9cd98785b7da5b191806a88ae44e
+v2/assets/understory/weed_plant_02_diff_1k.jpg	Weed Plant 02	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/weed_plant_02	原图	6bcbf7f0b8eaf5156b9021f998dd9233ba4b095aa590f3621b94f47550e21eb9
+v2/assets/understory/weed_plant_02_nor_gl_1k.jpg	Weed Plant 02	Rob Tuytel（摄影）、Rico Cilliers（建模）	CC0-1.0	https://polyhaven.com/a/weed_plant_02	原图	53e277362656eaea87a59bc7c5b551e73d2cdb5b852b21d0ffb84becfc7b941d

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="830" viewBox="0 0 1260 830" role="img" aria-labelledby="head desc">
+<title id="head">罗姆楼周边和东南街角示意</title>
+<desc id="desc">左侧北为蒙民伟科技大楼，南为供热中心与自强科技楼。右侧放大入口，东南方两银杏之间的刻石位于门轴右侧，三条视线分别代表不同年份的照片。</desc>
+<defs>
+  <clipPath id="left"><rect x="30" y="104" width="583" height="654" rx="6"/></clipPath>
+  <clipPath id="right"><rect x="646" y="104" width="584" height="654" rx="6"/></clipPath>
+  <style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#263d41;font-size:16px}.title{font-size:24px;font-weight:bold}.minor{font-size:14px}.heavy{font-weight:bold}.road{stroke:#fffdfa;fill:none;stroke-linejoin:round}.wall{fill:#af5644}.other{fill:#c6c2b9;stroke:#958e86;stroke-width:.5}.dark{fill:#275561}.glass{fill:#80b4bf;stroke:#276276;stroke-width:.42}.note{font-size:15px;fill:#577078}.ray{stroke:#2f6275;stroke-width:.20;fill:none;stroke-dasharray:.65 .35}.line{fill:none;stroke:#304850;stroke-width:1.1}.white{fill:white}</style>
+  <g id="building">
+    <path class="wall" d="M-48.8 0 H0 V49 H17.4 V0 H0 V-17.4 H-48.8Z"/>
+    <circle r="15.4" class="glass"/>
+    <circle r="7.8" fill="#c5e1e3" stroke="#508796" stroke-width=".36"/>
+    <path d="M0 -15.4 A15.4 15.4 0 0 1 15.4 0" fill="none" stroke="#224e62" stroke-width=".45"/>
+  </g>
+  <g id="roads">
+    <path class="road" d="M-183 -35 H24 Q39 -35 39 -20 V176 M-36 -35 V-127 M-99 -35 V175" stroke-width="8"/>
+    <path class="road" d="M-85 57 H39 M-160 163 H39" stroke-width="5"/>
+  </g>
+  <g id="sight">
+    <path class="ray" d="M43 -48 L0 0 M41 -32 L0 0 M47 -29 L0 0"/>
+    <g fill="#235064" stroke="#fff" stroke-width=".25"><circle cx="43" cy="-48" r=".82"/><circle cx="41" cy="-32" r=".82"/><circle cx="47" cy="-29" r=".82"/></g>
+  </g>
+  <g id="island">
+    <path fill="#a8ba84" stroke="#839a68" stroke-width=".17" d="M24 -30.6 Q37.9 -31 37.2 -18 L24 -30.6 Z"/>
+    <circle fill="#326652" cx="31" cy="-23.9" r="2.05"/>
+    <path fill="#847f74" stroke="#454743" stroke-width=".14" d="M29.9 -26.9 L30.4 -27.6 L31.4 -27.5 L34.4 -24.4 L34.4 -23.4 L33.2 -23.2 L30.6 -25.4 Z"/>
+    <path d="M34.4 -24.4 V-23.4" fill="none" stroke="#aa3325" stroke-width=".39"/>
+    <g fill="#e3a73d" stroke="#fff4d7" stroke-width=".23"><circle cx="28.5" cy="-27.2" r="1.42"/><circle cx="35.6" cy="-21.8" r="1.42"/></g>
+  </g>
+</defs>
+<rect width="1260" height="830" fill="#fcfaf5"/>
+<text x="32" y="51" class="title">罗姆电子工程馆与邻楼</text>
+<text x="32" y="81" class="note">沿街方向朝上，约为北偏西 2°</text>
+<text x="647" y="51" class="title">东南入口与三处街角机位</text>
+<text x="647" y="81" class="note">橙色为两株银杏，深绿为松，红线表示刻字所在的石面</text>
+<g clip-path="url(#left)">
+ <rect x="30" y="104" width="583" height="654" fill="#e9e8df"/>
+ <g transform="translate(348 508) scale(2.39 -2.39)">
+  <path fill="#dae4d5" d="M-55 -30H35V157H-55Z"/>
+  <path fill="#d1ddcb" d="M45 -120H78V180H45Z"/>
+  <path fill="#cdd6d5" d="M52 -120H68V180H52Z"/>
+  <path fill="none" stroke="#909c9c" stroke-width="1" d="M81 -120V180 M84 -120V180"/>
+  <path stroke="#849787" stroke-width=".65" d="M46 -122 V180" stroke-dasharray="3 2"/>
+  <use href="#roads"/>
+  <g class="other">
+   <path d="M-56 65 H18 V151 H-56 V130 H-4 V85 H-56Z"/>
+   <path d="M-166 -139 V-53 H-91 V-59 H-40 V-140 H-63 V-82 H-166Z"/>
+   <path d="M-19 -125 V-48 H15 V-125Z"/>
+   <rect x="-136" y="65" width="48" height="18"/>
+   <rect x="-137" y="126" width="47" height="20"/>
+   <rect x="-129" y="-21" width="24" height="62"/>
+  </g>
+  <circle cx="1" cy="107.5" r="13" fill="#b8cace" stroke="#92a1a2" stroke-width=".55"/>
+  <use href="#building"/><use href="#island"/>
+  <path d="M-13 14H56V-63H-13Z" fill="none" stroke="#973d2a" stroke-width=".85" stroke-dasharray="2.5 1.5"/>
+ </g>
+ <text x="300" y="181" text-anchor="middle">北楼</text>
+ <text x="240" y="254" text-anchor="middle" class="heavy">蒙民伟科技大楼</text>
+ <text x="300" y="334" text-anchor="middle">南楼</text>
+ <text x="58" y="335">印刷厂</text>
+ <text x="167" y="454" class="heavy">电子工程馆</text>
+ <text x="188" y="679" text-anchor="middle" class="heavy">自强科技楼</text>
+ <text x="350" y="685" text-anchor="middle" transform="rotate(-90 350 685)">供热中心</text>
+ <text x="497" y="270" text-anchor="middle" transform="rotate(-90 497 270)">荷清路</text>
+ <text x="575" y="270" text-anchor="middle" transform="rotate(-90 575 270)">轨道交通</text>
+ <text x="430" y="466" text-anchor="middle" fill="#973d2a" class="minor">放大区</text>
+ <path class="line" d="M65 713V661 M59 674L65 660L71 674"/>
+ <text x="65" y="647" text-anchor="middle">北</text>
+</g>
+<g clip-path="url(#right)">
+ <rect x="646" y="104" width="584" height="654" fill="#e8e8df"/>
+ <g transform="translate(764 227) scale(8.35 -8.35)">
+  <path fill="#d7e3d1" d="M-25 -31H35V20H-25Z"/>
+  <path fill="#d5dfc9" d="M44 -66H52V17H44Z"/>
+  <use href="#roads"/>
+  <path fill="#f8f6ed" d="M-1 -17H0V0H17L36 -18L24 -31H11Z"/>
+  <use href="#building"/>
+  <g transform="rotate(45)">
+   <path d="M-12 -12H12 V-21 Q0 -12.6 -12 -21Z" fill="#c1bbb0"/>
+   <g stroke="#827e75" stroke-width=".115" fill="none">
+    <path d="M-11 -21.2 Q0 -13.9 11 -21.2 M-11 -21.6 Q0 -14.3 11 -21.6 M-11 -22 Q0 -14.7 11 -22 M-11 -22.4 Q0 -15.1 11 -22.4 M-11 -22.8 Q0 -15.5 11 -22.8 M-11 -23.2 Q0 -15.9 11 -23.2 M-11 -23.6 Q0 -16.3 11 -23.6"/>
+   </g>
+   <path d="M-6.3 -10H6.3" stroke="#285365" stroke-width=".5"/>
+   <path d="M0 -10V-49" stroke="#5c7567" stroke-dasharray=".9 .7" stroke-width=".15"/>
+   <circle cx="-3.85" cy="-14.4" r=".62" fill="#fff" stroke="#514d44" stroke-width=".13"/>
+   <circle cx="3.85" cy="-14.4" r=".62" fill="#fff" stroke="#514d44" stroke-width=".13"/>
+  </g>
+  <use href="#sight"/><use href="#island"/>
+  <path fill="#c6c2b9" d="M-23 -71V-48H15V-71Z"/>
+  <g fill="#92aa83"><circle cx="44" cy="-22.9" r="1.1"/><circle cx="39.3" cy="-29.1" r="1.1"/><circle cx="44" cy="-15" r="1.1"/><circle cx="44" cy="-7.5" r="1.1"/><circle cx="44" cy="1" r="1.1"/></g>
+ </g>
+ <text x="744" y="177" text-anchor="middle" class="heavy">圆筒</text>
+ <text x="742" y="201" text-anchor="middle" class="minor">半径约 15.4 米</text>
+ <text x="881" y="145" text-anchor="middle" class="white">东翼</text>
+ <text x="671" y="357" text-anchor="middle" class="white">南翼</text>
+ <path class="line" d="M844 273L914 215H965"/>
+ <text x="973" y="221">门厅</text>
+ <path class="line" d="M881 290L924 257H965"/>
+ <text x="973" y="262">双圆柱</text>
+ <path class="line" d="M910 316L943 298H965"/>
+ <text x="973" y="303">石阶 7 级</text>
+ <path class="line" d="M1030 450L975 489H908"/>
+ <text x="900" y="495" text-anchor="end">刻石</text>
+ <path class="line" d="M1044 512L1006 571H906"/>
+ <text x="898" y="576" text-anchor="end">入口中线</text>
+ <text x="1110" y="515" text-anchor="middle">2012</text>
+ <text x="1182" y="449" text-anchor="middle">2025</text>
+ <text x="1123" y="654" text-anchor="middle">2011</text>
+ <text x="759" y="699" text-anchor="middle">供热中心</text>
+ <path class="line" d="M965 716V722H1048.5V716"/>
+ <text x="1006" y="708" text-anchor="middle" class="minor">10 米</text>
+</g>
+<text x="31" y="796" class="note">按校园地图、屋顶量距和照片视线另绘。楼体、路缘及树位为造景估计。</text>
+<text x="1226" y="796" class="note" text-anchor="end">虚线连接各年实拍位置与圆筒中心。</text>
+</svg>

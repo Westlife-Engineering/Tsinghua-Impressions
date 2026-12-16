@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 867" width="1220" height="867" role="img" aria-labelledby="name desc">
+<title id="name">三教、六教和回看人文楼的方向</title>
+<desc id="desc">上方为校园北。三教北边的宽梯向东登上平台，转向南经过西门和下沉院。六教 B 区西梯朝东上，回看西北方可以看到人文楼。</desc>
+<style>text{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}</style>
+<rect width="1220" height="867" fill="#faf9f3"/>
+<text x="252" y="40.26" font-size="26" fill="#233d3b" font-weight="600" text-anchor="middle">三教的两座台阶与六教 B 区西门</text>
+<polyline points="534.0,32.0 581.0,32.0" fill="none" stroke="#6a3c72" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="581.0,32.0 570.2,26.7 570.2,37.3" fill="#6a3c72" stroke="none" stroke-width="1"/>
+<text x="612" y="37.70" font-size="16" fill="#6a3c72" font-weight="400" text-anchor="middle">登阶</text>
+<polyline points="658.0,32.0 705.0,32.0" fill="none" stroke="#266f63" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="705.0,32.0 694.2,26.7 694.2,37.3" fill="#266f63" stroke="none" stroke-width="1"/>
+<text x="761" y="37.70" font-size="16" fill="#266f63" font-weight="400" text-anchor="middle">俯看或回看</text>
+<text x="992" y="38.05" font-size="17" fill="#887461" font-weight="400" text-anchor="middle">校园北向上    ·    据模型绘制，单位为米</text>
+<polygon points="28.0,61.0 1192.0,61.0 1192.0,694.0 28.0,694.0" fill="#f3f0e7" stroke="none" stroke-width="1"/>
+<polygon points="37.7,64.3 89.6,64.3 127.4,692.1 75.4,692.1" fill="#e3e6e1" stroke="#e3e6e1" stroke-width="1"/>
+<text x="80" y="317.76" font-size="19" fill="#233d3b" font-weight="400" text-anchor="middle">学</text>
+<text x="86" y="405.76" font-size="19" fill="#233d3b" font-weight="400" text-anchor="middle">堂</text>
+<text x="92" y="493.76" font-size="19" fill="#233d3b" font-weight="400" text-anchor="middle">路</text>
+<polygon points="84.9,133.9 1175.2,133.9 1175.2,174.1 84.9,174.1" fill="#e3e6e1" stroke="none" stroke-width="1"/>
+<polygon points="122.6,643.0 1175.2,643.0 1175.2,679.8 122.6,679.8" fill="#e3e6e1" stroke="none" stroke-width="1"/>
+<polygon points="608.8,172.9 637.1,172.9 651.3,644.9 623.0,644.9" fill="#e3e6e1" stroke="#e3e6e1" stroke-width="1"/>
+<polygon points="1146.9,69.0 1189.4,69.0 1189.4,692.1 1146.9,692.1" fill="#e3e6e1" stroke="none" stroke-width="1"/>
+<text x="1165.76" y="330.33" font-size="18" fill="#233d3b" font-weight="400" text-anchor="middle">新</text>
+<text x="1165.76" y="396.41" font-size="18" fill="#233d3b" font-weight="400" text-anchor="middle">民</text>
+<text x="1165.76" y="462.49" font-size="18" fill="#233d3b" font-weight="400" text-anchor="middle">路</text>
+<polygon points="174.6,69.0 646.6,69.0 646.6,116.2 174.6,116.2" fill="#e4dbc9" stroke="none" stroke-width="1"/>
+<polygon points="726.8,69.0 1099.7,69.0 1099.7,116.2 726.8,116.2" fill="#e4dbc9" stroke="none" stroke-width="1"/>
+<text x="386.96" y="98.34" font-size="16" fill="#233d3b" font-weight="400" text-anchor="middle">人文楼南面</text>
+<text x="915.5999999999999" y="98.34" font-size="16" fill="#233d3b" font-weight="400" text-anchor="middle">新土木馆</text>
+<text x="339.76" y="159.70" font-size="16" fill="#233d3b" font-weight="400" text-anchor="middle">三教北支路</text>
+<text x="915.5999999999999" y="159.70" font-size="16" fill="#233d3b" font-weight="400" text-anchor="middle">向东到新民路</text>
+<text x="1137.44" y="664.74" font-size="16" fill="#233d3b" font-weight="400" text-anchor="middle">南支路</text>
+<polygon points="212.3,220.1 589.9,220.1 589.9,611.8 212.3,611.8" fill="#e7e2d5" stroke="none" stroke-width="1"/>
+<polygon points="217.0,220.1 523.8,220.1 523.8,299.4 217.0,299.4" fill="#e5cdb2" stroke="#887461" stroke-width="1"/>
+<text x="372.8" y="266.14" font-size="18" fill="#233d3b" font-weight="400" text-anchor="middle">三段  ·  五层</text>
+<polygon points="328.9,394.7 589.9,394.7 589.9,474.0 328.9,474.0" fill="#e5cdb2" stroke="#887461" stroke-width="1"/>
+<text x="471.91999999999996" y="440.78" font-size="18" fill="#233d3b" font-weight="400" text-anchor="middle">二段</text>
+<polygon points="328.9,531.6 589.9,531.6 589.9,610.9 328.9,610.9" fill="#e5cdb2" stroke="#887461" stroke-width="1"/>
+<text x="471.91999999999996" y="577.66" font-size="18" fill="#233d3b" font-weight="400" text-anchor="middle">一段</text>
+<polygon points="523.8,229.5 589.9,229.5 589.9,290.9 523.8,290.9" fill="#e5cdb2" stroke="#887461" stroke-width="1"/>
+<polygon points="328.9,474.0 369.0,474.0 369.0,531.6 328.9,531.6" fill="#e5cdb2" stroke="#887461" stroke-width="1"/>
+<polygon points="342.1,300.3 354.9,300.3 354.9,394.7 342.1,394.7" fill="#ae9587" stroke="none" stroke-width="1"/>
+<text x="396.4" y="352.86" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">跨院桥</text>
+<polygon points="169.8,394.7 212.3,394.7 212.3,597.7 169.8,597.7" fill="#b99c83" stroke="#887461" stroke-width="1"/>
+<polygon points="212.3,394.7 262.1,394.7 262.1,597.7 212.3,597.7" fill="#d1866b" stroke="#887461" stroke-width="1"/>
+<polygon points="212.3,496.7 262.1,496.7 262.1,597.7 212.3,597.7" fill="#d9d7ce" stroke="#887461" stroke-width="1"/>
+<polygon points="212.3,404.2 259.5,404.2 259.5,404.8 212.3,404.8" fill="#8d523f" stroke="none" stroke-width="1"/>
+<polygon points="212.3,410.8 259.5,410.8 259.5,411.4 212.3,411.4" fill="#8d523f" stroke="none" stroke-width="1"/>
+<polygon points="212.3,417.4 259.5,417.4 259.5,418.0 212.3,418.0" fill="#8d523f" stroke="none" stroke-width="1"/>
+<polygon points="212.3,424.0 259.5,424.0 259.5,424.6 212.3,424.6" fill="#8d523f" stroke="none" stroke-width="1"/>
+<polygon points="212.3,430.6 259.5,430.6 259.5,431.3 212.3,431.3" fill="#8d523f" stroke="none" stroke-width="1"/>
+<polygon points="212.3,437.2 259.5,437.2 259.5,437.9 212.3,437.9" fill="#8d523f" stroke="none" stroke-width="1"/>
+<polygon points="212.3,443.8 259.5,443.8 259.5,444.5 212.3,444.5" fill="#8d523f" stroke="none" stroke-width="1"/>
+<polygon points="212.3,450.4 259.5,450.4 259.5,451.1 212.3,451.1" fill="#8d523f" stroke="none" stroke-width="1"/>
+<polygon points="179.3,327.2 180.8,327.2 180.8,394.2 179.3,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,597.7 322.5,597.7 322.5,599.0 287.8,599.0" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="183.1,327.2 184.6,327.2 184.6,394.2 183.1,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,600.8 322.5,600.8 322.5,602.2 287.8,602.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="186.8,327.2 188.3,327.2 188.3,394.2 186.8,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,603.9 322.5,603.9 322.5,605.3 287.8,605.3" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="190.6,327.2 192.1,327.2 192.1,394.2 190.6,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,607.0 322.5,607.0 322.5,608.4 287.8,608.4" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="194.4,327.2 195.9,327.2 195.9,394.2 194.4,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,610.1 322.5,610.1 322.5,611.5 287.8,611.5" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="198.2,327.2 199.7,327.2 199.7,394.2 198.2,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,613.3 322.5,613.3 322.5,614.6 287.8,614.6" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="201.9,327.2 203.4,327.2 203.4,394.2 201.9,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,616.4 322.5,616.4 322.5,617.7 287.8,617.7" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="205.7,327.2 207.2,327.2 207.2,394.2 205.7,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,619.5 322.5,619.5 322.5,620.9 287.8,620.9" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="209.5,327.2 211.0,327.2 211.0,394.2 209.5,394.2" fill="#887461" stroke="none" stroke-width="1"/>
+<polygon points="287.8,622.6 322.5,622.6 322.5,624.0 287.8,624.0" fill="#887461" stroke="none" stroke-width="1"/>
+<text x="188.72" y="310.38" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">北阶</text>
+<text x="268.96" y="664.38" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">南阶</text>
+<text x="457.76" y="508.26" font-size="14" fill="#887461" font-weight="400" text-anchor="middle">一、二段之间的院落</text>
+<polyline points="316.2,479.7 316.2,526.9" fill="none" stroke="#6a3c72" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="328.904" cy="408.88" r="4" fill="#6a3c72"/>
+<text x="302.0" y="413.86" font-size="14" fill="#6a3c72" font-weight="400" text-anchor="middle">壁像</text>
+<circle cx="316.15999999999997" cy="503.28" r="4" fill="#6a3c72"/>
+<text x="283.12" y="508.26" font-size="14" fill="#6a3c72" font-weight="400" text-anchor="middle">西门</text>
+<circle cx="328.904" cy="597.68" r="4" fill="#6a3c72"/>
+<text x="283.12" y="590.86" font-size="14" fill="#6a3c72" font-weight="400" text-anchor="middle">题字</text>
+<text x="235.92" y="470.50" font-size="14" fill="#233d3b" font-weight="400" text-anchor="middle">下沉</text>
+<text x="235.92" y="489.38" font-size="14" fill="#233d3b" font-weight="400" text-anchor="middle">院</text>
+<polyline points="155.7,357.0 264.2,357.0 273.7,437.2" fill="none" stroke="#6a3c72" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="273.7,437.2 277.7,425.9 267.1,427.1" fill="#6a3c72" stroke="none" stroke-width="1"/>
+<polyline points="304.8,635.4 304.8,559.9" fill="none" stroke="#6a3c72" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="304.8,559.9 299.5,570.7 310.2,570.7" fill="#6a3c72" stroke="none" stroke-width="1"/>
+<polyline points="186.4,427.8 188.7,541.0" fill="none" stroke="#266f63" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="188.7,541.0 193.8,530.2 183.2,530.4" fill="#266f63" stroke="none" stroke-width="1"/>
+<polygon points="764.6,208.8 988.8,208.8 988.8,248.4 764.6,248.4" fill="#c4d1d2" stroke="#887461" stroke-width="1"/>
+<polygon points="717.4,228.1 1038.3,228.1 863.7,399.4 844.8,375.8 849.5,366.4" fill="#dda289" stroke="#887461" stroke-width="1"/>
+<text x="877.8399999999999" y="292.92" font-size="19" fill="#233d3b" font-weight="400" text-anchor="middle">六教 B 区</text>
+<polygon points="731.5,209.4 769.3,209.4 769.3,227.8 731.5,227.8" fill="#887461" stroke="none" stroke-width="1"/>
+<text x="807.04" y="196.74" font-size="14" fill="#6a3c72" font-weight="400" text-anchor="middle">B 区西门</text>
+<polyline points="684.3,218.7 764.6,218.7" fill="none" stroke="#6a3c72" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="764.6,218.7 753.8,213.3 753.8,224.0" fill="#6a3c72" stroke="none" stroke-width="1"/>
+<polyline points="757.5,210.6 561.6,116.7" fill="none" stroke="#266f63" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="561.6,116.7 569.0,126.2 573.6,116.6" fill="#266f63" stroke="none" stroke-width="1"/>
+<circle cx="646.56" cy="139.84" r="3" fill="#887461"/>
+<circle cx="646.56" cy="148.7608" r="3" fill="#887461"/>
+<circle cx="646.56" cy="157.6816" r="3" fill="#887461"/>
+<circle cx="646.56" cy="166.6024" r="3" fill="#887461"/>
+<text x="594.64" y="187.30" font-size="14" fill="#233d3b" font-weight="400" text-anchor="middle">四只石球</text>
+<polygon points="627.7,138.0 639.0,138.0 639.0,141.5 627.7,141.5" fill="#ffffff" stroke="none" stroke-width="1"/>
+<polygon points="627.7,147.0 639.0,147.0 639.0,150.6 627.7,150.6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<polygon points="627.7,156.1 639.0,156.1 639.0,159.6 627.7,159.6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<polygon points="627.7,165.1 639.0,165.1 639.0,168.7 627.7,168.7" fill="#ffffff" stroke="none" stroke-width="1"/>
+<polygon points="846.0,420.0 741.5,524.5 736.2,518.9 731.2,513.0 726.5,506.9 722.1,500.5 718.0,493.9 714.3,487.1 711.0,480.1 708.1,473.0 705.5,465.7 703.3,458.3 701.5,450.7 700.1,443.1 699.1,435.5 698.4,427.8 698.2,420.0 698.4,412.3 699.1,404.6 700.1,396.9 701.5,389.3 703.3,381.8 705.5,374.4 708.1,367.1 711.0,359.9 714.3,352.9 718.0,346.2 722.1,339.6 726.5,333.2 731.2,327.0 736.2,321.2 741.5,315.6" fill="#dda289" stroke="#887461" stroke-width="1"/>
+<polygon points="755.1,357.0 792.9,319.2 830.6,357.0 792.9,394.7" fill="#bb876e" stroke="#887461" stroke-width="1"/>
+<polyline points="755.1,357.0 792.9,319.2" fill="none" stroke="#6a3c72" stroke-width="3" stroke-linejoin="round"/>
+<text x="745.68" y="352.50" font-size="14" fill="#6a3c72" font-weight="400" text-anchor="middle">门</text>
+<text x="750.4" y="424.73" font-size="18" fill="#233d3b" font-weight="400" text-anchor="middle">C 区</text>
+<polygon points="726.8,616.6 1113.8,234.2 1113.8,541.0 1038.3,616.6" fill="#dda289" stroke="#887461" stroke-width="1"/>
+<text x="991.12" y="519.48" font-size="19" fill="#233d3b" font-weight="400" text-anchor="middle">六教 A 区</text>
+<polygon points="840.1,460.8 852.8,448.1 892.0,487.2 879.3,500.0" fill="#ae9587" stroke="#887461" stroke-width="1"/>
+<polygon points="967.5,333.4 980.3,320.6 1019.4,359.8 1006.7,372.5" fill="#ae9587" stroke="#887461" stroke-width="1"/>
+<circle cx="689.04" cy="290.88" r="11" fill="#5f825c"/>
+<circle cx="656.0" cy="328.64" r="11" fill="#5f825c"/>
+<circle cx="665.4399999999999" cy="427.76" r="11" fill="#739668"/>
+<circle cx="660.7199999999999" cy="550.48" r="11" fill="#c7a854"/>
+<circle cx="693.76" cy="550.48" r="11" fill="#c7a854"/>
+<text x="736.24" y="305.30" font-size="14" fill="#233d3b" font-weight="400" text-anchor="middle">桧柏</text>
+<text x="679.6" y="465.78" font-size="14" fill="#233d3b" font-weight="400" text-anchor="middle">国槐</text>
+<text x="674.88" y="588.50" font-size="14" fill="#233d3b" font-weight="400" text-anchor="middle">银杏</text>
+<polyline points="420.0,659.0 514.4,659.0" fill="none" stroke="#233d3b" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="420.0,654.8 420.0,663.8" fill="none" stroke="#233d3b" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="467.2,654.8 467.2,663.8" fill="none" stroke="#233d3b" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="514.4,654.8 514.4,663.8" fill="none" stroke="#233d3b" stroke-width="2" stroke-linejoin="round"/>
+<text x="545.0799999999999" y="664.02" font-size="14" fill="#233d3b" font-weight="400" text-anchor="middle">20 m</text>
+<text x="245" y="737.12" font-size="20" fill="#233d3b" font-weight="600" text-anchor="middle">东西剖面    ·    三教北侧宽阶</text>
+<text x="866" y="737.12" font-size="20" fill="#233d3b" font-weight="600" text-anchor="middle">东西剖面    ·    六教 B 区西梯</text>
+<polyline points="52.0,826.0 151.0,826.0 151.0,823.4 163.2,823.4 163.2,820.9 175.4,820.9 175.4,818.3 187.7,818.3 187.7,815.8 199.9,815.8 199.9,813.2 212.1,813.2 212.1,810.7 224.3,810.7 224.3,808.1 236.6,808.1 236.6,805.6 248.8,805.6 248.8,803.0 261.0,803.0 306.0,803.0 306.0,800.4 318.2,800.4 318.2,797.9 330.4,797.9 330.4,795.3 342.7,795.3 342.7,792.8 354.9,792.8 354.9,790.2 367.1,790.2 367.1,787.7 379.3,787.7 379.3,785.1 391.6,785.1 391.6,782.6 403.8,782.6 403.8,780.0 416.0,780.0 570.0,780.0" fill="none" stroke="#887461" stroke-width="2" stroke-linejoin="round"/>
+<text x="97" y="852.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">路边  +0.13</text>
+<text x="275" y="829.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">休息台</text>
+<text x="442" y="764.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">+2.47</text>
+<text x="473" y="808.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">上平台</text>
+<text x="534" y="764.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">往跨院桥</text>
+<polyline points="142.0,792.0 346.0,750.0" fill="none" stroke="#6a3c72" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="346.0,750.0 334.4,747.0 336.5,757.4" fill="#6a3c72" stroke="none" stroke-width="1"/>
+<polyline points="649.0,826.0 748.0,826.0 748.0,823.1 761.8,823.1 761.8,820.2 775.5,820.2 775.5,817.4 789.2,817.4 789.2,814.5 803.0,814.5 803.0,811.6 816.8,811.6 816.8,808.8 830.5,808.8 830.5,805.9 844.2,805.9 844.2,803.0 858.0,803.0 903.0,803.0 903.0,800.1 916.8,800.1 916.8,797.2 930.5,797.2 930.5,794.4 944.2,794.4 944.2,791.5 958.0,791.5 958.0,788.6 971.8,788.6 971.8,785.8 985.5,785.8 985.5,782.9 999.2,782.9 999.2,780.0 1013.0,780.0 1167.0,780.0" fill="none" stroke="#887461" stroke-width="2" stroke-linejoin="round"/>
+<text x="694" y="852.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">梯脚  +0.13</text>
+<text x="872" y="829.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">休息台</text>
+<text x="1039" y="764.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">+2.53</text>
+<text x="1070" y="808.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">上平台</text>
+<text x="1131" y="764.34" font-size="15" fill="#233d3b" font-weight="400" text-anchor="middle">玻璃门</text>
+<polyline points="739.0,792.0 943.0,750.0" fill="none" stroke="#6a3c72" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="943.0,750.0 931.4,747.0 933.5,757.4" fill="#6a3c72" stroke="none" stroke-width="1"/>
+<polyline points="1166.0,779.0 1166.0,745.0" fill="none" stroke="#6a3c72" stroke-width="4" stroke-linejoin="round"/>
+</svg>
